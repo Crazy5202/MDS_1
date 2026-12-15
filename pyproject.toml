@@ -1,0 +1,20 @@
+[project]
+name = "mds-1"
+version = "0.1.0"
+description = "Materials for lab_1.ipynb (MDS)"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "scipy>=1.10",
+    "umap-learn>=0.6.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.25",
+    "jupyter>=1.0",
+]
